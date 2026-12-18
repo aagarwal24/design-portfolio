@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RC Car Drivetrain and Chassis – Avin Agarwal</title>
+<meta name="description" content="Engineering portfolio of Avin Agarwal, a Mechanical Engineering student at UT Austin: Baja SAE steering, robot shooter redesign, and RC car drivetrain and chassis.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#BF4E00}
+a:hover{color:#8F3A00}
+a:focus-visible,button:focus-visible{outline:3px solid #F2B84B;outline-offset:3px}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;background:#FFFFFF;border:1px solid #C5CFD8;border-radius:8px;font-size:15px;line-height:1.5;text-align:left}
+.t th,.t td{padding:12px 16px;border-bottom:1px solid #D5DCE3;vertical-align:top;text-align:left}
+.t thead th{background:#E7EDF2;font-weight:600;color:#12202D}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.nav a{text-decoration:none;color:#E8EEF5}
+.nav a:hover{color:#FF8A3D}
+.card{display:block;text-decoration:none;color:#12202D}
+.card:hover .cardtitle{color:#BF4E00}
+
+@media (prefers-reduced-motion: no-preference){
+html{scroll-behavior:smooth}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}}
+@keyframes fadeIn{from{opacity:0}}
+.hero-nav{animation:fadeIn .9s ease both}
+.load-1{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .1s both}
+.load-2{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .25s both}
+.load-3{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .4s both}
+.load-4{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .55s both}
+.load-5{animation:fadeUp 1s cubic-bezier(.2,.7,.2,1) .7s both}
+@supports (animation-timeline: view()){
+.reveal{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+.reveal:nth-child(2){animation-range:entry 8% entry 68%}
+.reveal:nth-child(3){animation-range:entry 16% entry 76%}
+.reveal:nth-child(n+4){animation-range:entry 24% entry 84%}
+}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap">
+</head>
+<body>
+<div style="background: #F6F8FA; color: #12202D; font-family: Inter,system-ui,sans-serif; font-size: 17px; line-height: 1.65; position: relative">
+
+<div class="hero-nav" style="background:#101B2B;color:#E8EEF5">
+<div style="max-width:1120px;margin:0 auto;padding:20px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px">
+<a href="index.html" style="color:#FF8A3D;text-decoration:none;font-weight:500;padding:10px 0">← Back to all projects</a>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">Avin Agarwal</div>
+</div>
+</div>
+<div id="rc-car" style="max-width:1120px;margin:48px auto 0;padding:0 40px;box-sizing:border-box">
+<div style="padding-top:0">
+<div class="load-1" style="font-size:15px;font-weight:600;color:#BF4E00">ME 338 Machine Elements</div>
+<h3 class="load-2" style="margin:6px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1">RC car drivetrain and chassis</h3>
+<div class="load-3" style="display:flex;flex-wrap:wrap;gap:40px;margin-top:28px;align-items:flex-start">
+<div style="flex:1 1 440px;min-width:0">
+<p class="reveal" style="margin: 0; max-width: 560px; text-align: justify">I designed a custom laser-cut chassis and a 9:1 gear reduction drivetrain for an RC car. The car was delivered on time, came in 40% under budget and placed 6th at the class competition.</p>
+
+</div>
+<div style="flex:1 1 440px;min-width:0">
+<table class="t reveal">
+<thead>
+<tr><th scope="col" style="width: 28%">Area</th><th scope="col" style="width: 28%">Design choice</th><th scope="col" style="width: 44%">Reasonings and Results</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row" style="font-weight:600">Chassis</th><td>Laser-cut design</td><td>1/4" plywood offered best stiffness to cost ratio</td></tr>
+<tr><th scope="row" style="font-weight:600">Drivetrain</th><td>9:1 gear reduction</td><td>Allowed for ideally sized gear for FDM priniting</td></tr>
+<tr><th scope="row" style="font-weight:600">Budget</th><td>$100</td><td>40% under budget</td></tr>
+<tr><th scope="row" style="font-weight:600">Schedule</th><td>3 months</td><td>Delivered on time</td></tr>
+<tr><th scope="row" style="font-weight:600">Competition</th><td>Class competition</td><td>Placed 6th</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:40px;padding-top:20px;border-top:1px solid #C5CFD8;font-size:16px;font-weight:500"><span style="color:#3B4C5C">Jump to:</span><a href="#chassis">Chassis design</a><a href="#drivetrain">Drivetrain design</a><a href="#manufacturing">Manufacturing and assembly</a><a href="#testing">Testing and troubleshooting</a><a href="#learned">What I learned</a></div>
+<h4 class="reveal" id="chassis" style="margin:48px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:28px;line-height:1.2">Chassis design</h4>
+<p class="reveal" style="margin: 0; max-width: 540px; text-align: justify"><br>The chassis started as a largely arbitrary 12 in × 6 in box and took shape as we found issues. We wanted to keep it as simple as possible, so we measured all the electrical components and sourced the tires first, then made the most compact shape that could fit all of them properly. Varun made an initial basic design for Design Review 1 and Aditya ran an FEA on it, but that design was scrapped as the drivetrain and steering designs came together.</p>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">Iteration 1: scrap acrylic prototype</h5>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:20px;align-items:flex-start"><div style="flex:1 1 360px;min-width:0"><p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">Once the general shape was settled, I added cutouts for the drivetrain at the rear, the steering servo at the front, and slots for zip ties to hold the battery. After the other subsystems were built, I went back and added mounting holes as needed.</p><p class="reveal" style="margin: 14px 0 0; max-width: 540px; text-align: justify">The motor controller and receiver had no mounting holes, so I left room on the chassis to attach them with velcro. This first iteration was cut from scrap ¼ in acrylic.</p></div><figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0;max-width:460px;"><img src="images/rc-fig1-chassis-acrylic.jpg" alt="Top view of the first chassis iteration made from clear acrylic, with the motor, battery, servo, motor controller and receiver mounted" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 1. First iteration of the chassis.</figcaption></figure></div>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">Iteration 2: birch plywood</h5>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:20px;align-items:flex-start"><figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0;max-width:460px;"><img src="images/rc-fig2-chassis-drawing.jpg" alt="Engineering drawing of the final chassis plate with top, isometric and side views" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 2. Final designed iteration.</figcaption></figure><div style="flex:1 1 360px;min-width:0"><p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">We moved on almost immediately to a more final version cut from our intended ¼ in birch plywood. It fixed spacing issues from the first version, most notably in the gearbox area for better gear fitment. It also enlarged the servo slot so the servo could be mounted from underneath and added cutouts for the front wheels to turn.</p><p class="reveal" style="margin: 14px 0 0; max-width: 540px; text-align: justify">The drawing shows an 11 in × 5.625 in plate, 0.250 in thick.</p></div></div>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">Iteration 3: hand-modified final</h5>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:20px;align-items:flex-start"><div style="flex:1 1 360px;min-width:0"><p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">During testing, the steering bearing mount slid against the chassis and kept the steering from working. We didn’t have time to redesign and recut the chassis, so I used a jigsaw to remove the area that was interfering.</p><p class="reveal" style="margin: 14px 0 0; max-width: 540px; text-align: justify">I also used the jigsaw to extend the servo slot further, because the designed slot was too small. This is the final version of the chassis.</p></div><figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0;max-width:320px;"><img src="images/rc-fig3-chassis-final.jpg" alt="Top view of the finished RC car chassis with the battery, motor, gearbox and steering assembled on birch plywood" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 3. Final version of the chassis, with manual changes to the front end (top) from the original design.</figcaption></figure></div>
+<h4 class="reveal" id="drivetrain" style="margin:48px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:28px;line-height:1.2">Drivetrain design</h4>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:20px;align-items:flex-start"><div style="flex:1 1 360px;min-width:0"><p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">Like the chassis, the goal for the drivetrain was to keep it as simple, and therefore reliable, as possible. My first idea was a direct drive system, but in our design review Dr. Sha recommended a 9:1 gear reduction. That would have made the main gear far too large for direct drive, so I pivoted to a two-stage system.</p><p class="reveal" style="margin: 14px 0 0; max-width: 540px; text-align: justify">To get the reduction, I chose a 3:1:3:1 system with 45- and 15-tooth gears. This balanced being compact with being big enough to fit the shaft safely and to be 3D printed without compromising tooth strength. Gear models came from STLGears.com and were all configured to press fit onto their shafts.</p></div><div style="flex:1 1 360px;min-width:0"><table class="t reveal"><thead><tr><th scope="col" style="width:46%">Gear specification</th><th scope="col">Value</th></tr></thead><tbody><tr><th scope="row" style="font-weight:600">Total reduction</th><td>9:1, in two stages</td></tr><tr><th scope="row" style="font-weight:600">Stage ratios</th><td>3:1:3:1</td></tr><tr><th scope="row" style="font-weight:600">Tooth counts</th><td>45 and 15</td></tr><tr><th scope="row" style="font-weight:600">Module</th><td>0.8</td></tr><tr><th scope="row" style="font-weight:600">Pitch diameters</th><td>36 mm and 12 mm</td></tr><tr><th scope="row" style="font-weight:600">Shaft fit</th><td>Press fit</td></tr></tbody></table></div></div>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">Gearbox</h5>
+<div style="margin-top:20px"><p class="reveal" style="margin:0;max-width:720px">To keep the design simple, I made the gearbox with a single through-shaft. A gear on one side meshes with the motor, and a pinion meshes with the drive gear on the axle.</p><p class="reveal" style="margin:14px 0 0;max-width:720px">Because the layout depends on the gear pitch diameters, I first mapped the pitch diameters against the chassis, then designed the gearbox parametrically around that geometry. This made sure the gears would mesh as intended and made the design easy to change. Clamp collars stop the through-shaft from sliding.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:32px;margin-top:24px;align-items:flex-start"><figure class="reveal" style="flex:1 1 320px;min-width:0;margin:0;max-width:460px"><img src="images/rc-fig4-pitch-layout.jpg" alt="Sketch of gear pitch circles with dimensions, laid out against the shaded chassis outline" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 4. Pitch diameter layout for the parametric gearbox design (shaded box is the chassis).</figcaption></figure><figure class="reveal" style="flex:1 1 320px;min-width:0;margin:0;max-width:520px"><img src="images/rc-fig5-gearbox-drawing.jpg" alt="Engineering drawing of the gearbox with top, isometric and side views" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 5. Gearbox design.</figcaption></figure></div>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">Motor mount</h5>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:20px;align-items:flex-start"><div style="flex:1 1 360px;min-width:0"><p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">Once the gearbox was done, I made a simple two-part mount for the motor. The bottom piece raises the motor to the right height to mesh with the gearbox, and the top piece clamps down on the motor to stop it from translating or rotating.</p></div><figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0;max-width:460px;"><img src="images/rc-fig6-motor-mount-drawing.jpg" alt="Engineering drawing of the two-part motor mount assembly with top, isometric, front and side views" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 6. Two-part motor mount assembly.</figcaption></figure></div>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">Rear axle bearing mounts</h5>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:20px;align-items:flex-start"><figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0;max-width:460px;"><img src="images/rc-fig7-axle-mount-drawing.jpg" alt="Engineering drawing of the rear axle bearing mount with front, isometric and side views" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 7. Rear axle bearing mount.</figcaption></figure><div style="flex:1 1 360px;min-width:0"><p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">The last part of the drivetrain was the rear axle bearing mounts. Our original design used an 8 mm hex shaft, but it was delayed in transit, so we switched to a 3/16 in square shaft with ¼ in ID bearings. These gave the rear axle the rigidity it needed, since it sees high, cyclic loads compared with the rest of the car.</p><p class="reveal" style="margin: 14px 0 0; max-width: 540px; text-align: justify">The mounts were parametrically designed from the same pitch diameter map as the gearbox, which again ensured the drive gear would mesh properly with the pinion. Clamp collars also stop the rear axle from sliding.</p></div></div>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">The completed drivetrain</h5>
+<div style="display:flex;flex-wrap:wrap;gap:32px;margin-top:20px"><figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0;max-width:300px;"><img src="images/rc-fig8-drivetrain-back.jpg" alt="Back view of the completed drivetrain showing the motor, gears and rear axle" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 8. Back view of the completed drivetrain.</figcaption></figure><figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0;max-width:300px;"><img src="images/rc-fig9-drivetrain-top.jpg" alt="Top view of the completed drivetrain showing the motor mount, gears and rear axle" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF"><figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Figure 9. Top view of the completed drivetrain.</figcaption></figure></div>
+<h4 class="reveal" id="manufacturing" style="margin:48px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:28px;line-height:1.2">Manufacturing and assembly</h4>
+<p class="reveal" style="margin: 0; max-width: 540px; text-align: justify"><br>Beyond the design phase, I was also involved in manufacturing, assembly and testing. The chassis was laser cut, and most other components were 3D printed in PETG unless they were bought off the shelf.</p>
+<div style="margin-top:24px"><table class="t reveal"><thead><tr><th scope="col" style="width:24%">Part</th><th scope="col" style="width:28%">Process and material</th><th scope="col">Tolerances and settings</th></tr></thead><tbody><tr><th scope="row" style="font-weight:600">Chassis</th><td>Laser cut from ¼ in birch plywood</td><td>Holes kept true-to-size, because the laser kerf naturally gives bolts enough clearance.</td></tr><tr><th scope="row" style="font-weight:600">Motor mount, gearbox and axle mounts</th><td>3D printed in PETG</td><td>Bolt holes +0.005 in; bearing holes true-to-size for a snug press fit; extra wall loops so the press fits don’t deform the plastic and come loose.</td></tr><tr><th scope="row" style="font-weight:600">Gears</th><td>3D printed in PETG</td><td>Extra wall loops and 100% infill so the teeth don’t fracture under load. The center pattern was set to press fit onto the square shaft or the motor, and the wall loops helped there too.</td></tr></tbody></table></div>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">Why PETG</h5>
+<p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">We chose PETG for its strength and heat resistance. It also shrinks less after printing than PLA, which matters for tight tolerances. The heat resistance came in handy with the gears and likely saved our gear teeth from melting.</p>
+<h5 class="reveal" style="margin:28px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;color:#BF4E00">How it held up</h5>
+<p class="reveal" style="margin: 0; max-width: 540px; text-align: justify">Through assembly and testing, these decisions proved correct: the gears never wore to the point of being unusable. The holes in the chassis for the steering did wear down from the friction of turning, so next time we would add washers there.</p>
+<h4 class="reveal" id="testing" style="margin:48px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:28px;line-height:1.2">Testing and troubleshooting</h4>
+<p class="reveal" style="margin: 0; max-width: 540px; text-align: justify"><br>Besides designing and evaluating the drivetrain and chassis, I helped troubleshoot the steering system. After the first assembly, it either wouldn’t turn at all or would get stuck in one orientation. We worked through the possible causes in turn:</p>
+<div style="margin-top:24px"><table class="t reveal"><thead><tr><th scope="col" style="width:30%">Suspected cause</th><th scope="col" style="width:34%">What we did</th><th scope="col">Outcome</th></tr></thead><tbody><tr><th scope="row" style="font-weight:600">Friction with the chassis</th><td>I cut away the interfering area of the chassis.</td><td>Did not fix the problem.</td></tr><tr><th scope="row" style="font-weight:600">Overtightened linkages</th><td>We slowly loosened them until they moved smoothly.</td><td>Not the root cause.</td></tr><tr><th scope="row" style="font-weight:600">Weak or faulty servo, and test orientation</th><td>We swapped in a fresh servo and recognized the steering has to be tested with the car horizontal.</td><td>The steering worked perfectly.</td></tr></tbody></table></div>
+<p class="reveal" style="margin: 14px 0 0; max-width: 540px; text-align: justify; width: 1041px; height: 120px">The root problem was a mix of the weak or faulty servo and the fact that we were testing the steering with the car standing up instead of horizontal to the ground. That meant the linkages were fighting gravity at an angle the design wasn’t made for.</p>
+<h4 class="reveal" id="learned" style="margin:48px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:28px;line-height:1.2">What I learned</h4>
+<p class="reveal" style="margin: 0; max-width: 540px; text-align: justify"><br>Keeping the chassis and drivetrain simple paid off, and the manufacturing choices (PETG, extra wall loops and tolerances matched to each fit) held up through testing. The main lesson came from what didn’t: the worn steering holes show I should have planned for friction at moving joints and added washers from the start. The steering troubleshooting also taught me to check how a system is being tested before changing the design.</p>
+</div>
+</div>
+
+<div style="margin-top:88px;background:#101B2B;color:#E8EEF5">
+<div style="max-width:1120px;margin:0 auto;padding:56px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between">
+<div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;line-height:1.2">Interested in working together?</div>
+<div style="margin-top:8px;color:#AFC0D2"><a href="mailto:avinagarwal24@gmail.com" style="color:#FF8A3D">avinagarwal24@gmail.com</a> · <a href="tel:+13858813346" style="color:#FF8A3D">385-881-3346</a></div>
+</div>
+<a href="index.html" style="display:inline-block;padding:14px 26px;background:#BF4E00;color:#FFFFFF;text-decoration:none;font-weight:600;border-radius:6px">Back to all projects</a>
+</div>
+</div>
+
+
+
+</div>
+</body>
+</html>

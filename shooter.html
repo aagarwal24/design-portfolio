@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robot Shooter Mechanism – Avin Agarwal</title>
+<meta name="description" content="Engineering portfolio of Avin Agarwal, a Mechanical Engineering student at UT Austin: Baja SAE steering, robot shooter redesign, and RC car drivetrain and chassis.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#BF4E00}
+a:hover{color:#8F3A00}
+a:focus-visible,button:focus-visible{outline:3px solid #F2B84B;outline-offset:3px}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;background:#FFFFFF;border:1px solid #C5CFD8;border-radius:8px;font-size:15px;line-height:1.5;text-align:left}
+.t th,.t td{padding:12px 16px;border-bottom:1px solid #D5DCE3;vertical-align:top;text-align:left}
+.t thead th{background:#E7EDF2;font-weight:600;color:#12202D}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.nav a{text-decoration:none;color:#E8EEF5}
+.nav a:hover{color:#FF8A3D}
+.card{display:block;text-decoration:none;color:#12202D}
+.card:hover .cardtitle{color:#BF4E00}
+
+@media (prefers-reduced-motion: no-preference){
+html{scroll-behavior:smooth}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}}
+@keyframes fadeIn{from{opacity:0}}
+.hero-nav{animation:fadeIn .9s ease both}
+.load-1{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .1s both}
+.load-2{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .25s both}
+.load-3{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .4s both}
+.load-4{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .55s both}
+.load-5{animation:fadeUp 1s cubic-bezier(.2,.7,.2,1) .7s both}
+@supports (animation-timeline: view()){
+.reveal{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+.reveal:nth-child(2){animation-range:entry 8% entry 68%}
+.reveal:nth-child(3){animation-range:entry 16% entry 76%}
+.reveal:nth-child(n+4){animation-range:entry 24% entry 84%}
+}
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap">
+</head>
+<body>
+<div style="background: #F6F8FA; color: #12202D; font-family: Inter,system-ui,sans-serif; font-size: 17px; line-height: 1.65; position: relative">
+
+<div class="hero-nav" style="background:#101B2B;color:#E8EEF5">
+<div style="max-width:1120px;margin:0 auto;padding:20px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px">
+<a href="index.html" style="color:#FF8A3D;text-decoration:none;font-weight:500;padding:10px 0">← Back to all projects</a>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">Avin Agarwal</div>
+</div>
+</div>
+<div id="shooter" style="max-width:1120px;margin:48px auto 0;padding:0 40px;box-sizing:border-box">
+<div style="padding-top:0">
+<div class="load-1" style="font-size:15px;font-weight:600;color:#BF4E00">UT Stampede Robotics (RAS)</div>
+<h3 class="load-2" style="margin:6px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1">Shooter mechanism redesign</h3>
+<div class="load-3" style="display:flex;flex-wrap:wrap;gap:40px;margin-top:28px;align-items:flex-start">
+<div style="flex:1 1 440px;min-width:0">
+<p class="reveal" style="margin:0;max-width:560px">The previous shooter was overengineered. It had too many parts, many screws were hard to reach, and it only went together in one very specific order, which made both building and repairing it slow. I used design for manufacturing and assembly (DFMA) to simplify it.</p>
+
+</div>
+<div style="flex:1 1 440px;min-width:0">
+<table class="t reveal">
+<thead>
+<tr><th scope="col" style="width:30%">Goal</th><th scope="col">Original shooter</th><th scope="col">My redesign</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row" style="font-weight:600">Total parts</th><td>14 unique parts</td><td>5 components, over 60% fewer</td></tr>
+<tr><th scope="row" style="font-weight:600">Fasteners</th><td>Many hard to access</td><td>Added fastener points and made them easier to reach</td></tr>
+<tr><th scope="row" style="font-weight:600">Assembly</th><td>Required a very specific order</td><td>Split into three bodies that are simpler to build</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<figure class="reveal" style="margin:48px 0 0">
+<img src="images/shooter-comparison.jpg" alt="SolidWorks views of the original shooter mechanism next to the redesigned version" style="display:block;width:100%;max-width:960px;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF">
+<figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">The original shooter and the redesigned version, side by side.</figcaption>
+</figure>
+
+<h4 class="reveal" style="margin:56px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px">Three bodies instead of a pile of parts</h4>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:20px;align-items:flex-start">
+<div style="flex:1 1 400px;min-width:0">
+<p class="reveal" style="margin:0;max-width:520px">I first worked out what every component was for, then looked for redundancies and combined parts without losing any function. The mechanism now splits into three main bodies:</p>
+<div style="margin-top:24px;display:flex;flex-direction:column;gap:20px;max-width:520px">
+<div style="border-top:2px solid #12202D;padding-top:12px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px">Central barrel</div>
+<div style="color:#3B4C5C">The main housing the ammunition travels through.</div>
+</div>
+<div style="border-top:2px solid #12202D;padding-top:12px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px">Bottom module</div>
+<div style="color:#3B4C5C">Everything below the barrel, including mounts for the flywheel motors and motor controllers.</div>
+</div>
+<div style="border-top:2px solid #12202D;padding-top:12px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px">Top module</div>
+<div style="color:#3B4C5C">Everything above the barrel, including mounts for the kicker wheel, RAS transmitter and FPV camera.</div>
+</div>
+</div>
+</div>
+<figure class="reveal" style="flex:1 1 360px;min-width:0;margin:0">
+<img src="images/shooter-redesign-exploded.jpg" alt="Exploded SolidWorks view of the redesigned shooter showing its five components" style="display:block;width:100%;height:auto;border:1px solid #C5CFD8;border-radius:8px;background:#FFFFFF">
+<figcaption style="margin-top:8px;font-size:14px;color:#3B4C5C">Exploded view of the five-component redesign.</figcaption>
+</figure>
+</div>
+
+
+<div style="display:flex;flex-wrap:wrap;gap:32px;margin-top:20px">
+
+
+</div>
+<h4 class="reveal" style="margin:56px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px">What I Learned</h4>
+<p class="reveal" style="margin:16px 0 0;max-width:720px">This project taught me how to take an already proven platform and use DFMA principles to make it easier to fabricate, assemble, and repair. I learned how to combine different types of manufacturing techniques (3D printing and laser cutting) and how to tolerance holes for each method.</p>
+</div>
+</div>
+
+<div style="margin-top:88px;background:#101B2B;color:#E8EEF5">
+<div style="max-width:1120px;margin:0 auto;padding:56px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between">
+<div>
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;line-height:1.2">Interested in working together?</div>
+<div style="margin-top:8px;color:#AFC0D2"><a href="mailto:avinagarwal24@gmail.com" style="color:#FF8A3D">avinagarwal24@gmail.com</a> · <a href="tel:+13858813346" style="color:#FF8A3D">385-881-3346</a></div>
+</div>
+<a href="index.html" style="display:inline-block;padding:14px 26px;background:#BF4E00;color:#FFFFFF;text-decoration:none;font-weight:600;border-radius:6px">Back to all projects</a>
+</div>
+</div>
+
+
+
+</div>
+</body>
+</html>
